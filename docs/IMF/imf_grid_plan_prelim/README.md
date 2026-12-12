@@ -11,7 +11,7 @@ Determine the Mach dependence of the IMF turnover in non-ideal MHD turbulence at
 
 The same three tables below are also provided separately for easy sharing or embedding.
 
-- Table 1: Physical parameters and root grid — [Markdown](IMF/imf_grid_plan_prelim/tables/01_root_grid.md) · [PNG](IMF/imf_grid_plan_prelim/tables/01_root_grid.png)
+- Table 1: Physical parameters and root grid — [Markdown](tables/01_root_grid.md) · [PNG](tables/01_root_grid.png)
 - Table 2: Matched physical refinement and mass resolution — [Markdown](IMF/imf_grid_plan_prelim/tables/02_refinement_levels.md) · [PNG](IMF/imf_grid_plan_prelim/tables/02_refinement_levels.png)
 - Table 3: Parameters held fixed across the Mach sequence — [Markdown](IMF/imf_grid_plan_prelim/tables/03_fixed_parameters.md) · [PNG](IMF/imf_grid_plan_prelim/tables/03_fixed_parameters.png)
 
