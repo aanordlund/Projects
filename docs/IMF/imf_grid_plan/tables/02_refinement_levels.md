@@ -95,4 +95,4 @@ Highlighted rows mark the three basic convergence-test resolutions to be priorit
 
 Cell mass = sink threshold density × minimum cell volume; it is not a minimum sink mass.
 
-[Full plan and calculation conventions](IMF/imf_grid_plan_complete/README.md)
+[Full plan and calculation conventions](IMF/imf_grid_plan/README.md)
