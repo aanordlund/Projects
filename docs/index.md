@@ -1,7 +1,7 @@
 ---
 icon: lucide/rocket
 ---
-[[Projects Overview|Project Overview]]
+[Projects](IMF/)
 
 # Get started
 
