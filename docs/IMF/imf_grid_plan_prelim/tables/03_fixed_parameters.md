@@ -25,4 +25,4 @@
 
 Physical sink density, cell mass and sink radii are fixed within each matched-resolution row, not across the entire resolution ladder.
 
-[Full plan and calculation conventions](IMF/imf_grid_plan/README.md)
+[Full plan and calculation conventions](IMF/imf_grid_plan_prelim/README.md)

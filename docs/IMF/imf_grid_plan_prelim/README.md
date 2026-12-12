@@ -11,9 +11,9 @@ Determine the Mach dependence of the IMF turnover in non-ideal MHD turbulence at
 
 The same three tables below are also provided separately for easy sharing or embedding.
 
-- Table 1: Physical parameters and root grid — [Markdown](IMF/imf_grid_plan/tables/01_root_grid.md) · [PNG](IMF/imf_grid_plan/tables/01_root_grid.png)
-- Table 2: Matched physical refinement and mass resolution — [Markdown](IMF/imf_grid_plan/tables/02_refinement_levels.md) · [PNG](IMF/imf_grid_plan/tables/02_refinement_levels.png)
-- Table 3: Parameters held fixed across the Mach sequence — [Markdown](IMF/imf_grid_plan/tables/03_fixed_parameters.md) · [PNG](IMF/imf_grid_plan/tables/03_fixed_parameters.png)
+- Table 1: Physical parameters and root grid — [Markdown](IMF/imf_grid_plan_prelim/tables/01_root_grid.md) · [PNG](IMF/imf_grid_plan_prelim/tables/01_root_grid.png)
+- Table 2: Matched physical refinement and mass resolution — [Markdown](IMF/imf_grid_plan_prelim/tables/02_refinement_levels.md) · [PNG](IMF/imf_grid_plan_prelim/tables/02_refinement_levels.png)
+- Table 3: Parameters held fixed across the Mach sequence — [Markdown](IMF/imf_grid_plan_prelim/tables/03_fixed_parameters.md) · [PNG](IMF/imf_grid_plan_prelim/tables/03_fixed_parameters.png)
 
 ## 1. Physical setup and root grid
 
@@ -95,7 +95,7 @@ The nominal sonic scale is not fully resolved at root level. The purpose of matc
 
 ## 4. Proposed execution priorities
 
-![Color-coded simulation matrix](IMF/imf_grid_plan/figures/run_matrix.svg)
+![Color-coded simulation matrix](IMF/imf_grid_plan_prelim/figures/run_matrix.svg)
 
 1. Mach 11.31 pilot, in the order 68.75, 17.19, then 34.38 AU (levels 14, 16, 15). Look for a plateau and monitor memory, timing and sink formation.
 2. Mach 8 and 16 at 34.38 AU; test the feasibility of Mach 22.63 at that same resolution early, without committing to all high-Mach runs. If needed, begin with a root/warm-up memory test before activating AMR.
@@ -106,7 +106,7 @@ Warm up each realization on the root grid for approximately 5–10 dynamical tim
 
 ## 5. Scientific strategy and convergence tests
 
-![Two convergence tests](IMF/imf_grid_plan/figures/convergence_strategy.svg)
+![Two convergence tests](IMF/imf_grid_plan_prelim/figures/convergence_strategy.svg)
 
 **The figure is schematic, not data or a predicted Mach trend.** The same set of points can be viewed in two complementary directions:
 

@@ -22,4 +22,4 @@
 
 Memory is a preliminary root-grid array proxy; AMR and fixed task overhead are excluded. Nominal and exact box masses are both shown.
 
-[Full plan and calculation conventions](IMF/imf_grid_plan/README.md)
+[Full plan and calculation conventions](IMF/imf_grid_plan_prelim/README.md)

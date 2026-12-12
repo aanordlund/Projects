@@ -11,4 +11,4 @@
 
 Mach columns give levelmax. Cell mass = sink threshold density × minimum cell volume; it is not a minimum sink mass.
 
-[Full plan and calculation conventions](IMF/imf_grid_plan/README.md)
+[Full plan and calculation conventions](IMF/imf_grid_plan_prelim/README.md)
