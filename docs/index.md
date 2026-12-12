@@ -1,6 +1,7 @@
 ---
 icon: lucide/rocket
 ---
+[[Projects Overview|Project Overview]]
 
 # Get started
 
