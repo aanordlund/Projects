@@ -1,3 +1,3 @@
 Create a subdirectory for each project
 
-[[docs]]
+[[docs/index.nml]]
