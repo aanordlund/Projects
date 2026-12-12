@@ -1,1 +1,1 @@
-[IMF/imf_grid_plan/README](imf_grid_plan/README.md)
+[IMF peak versus sonic Mach number](imf_grid_plan/README.md)
