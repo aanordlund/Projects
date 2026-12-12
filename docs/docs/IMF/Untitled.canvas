@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"c2b23beb10f7467d","x":-260,"y":-220,"width":250,"height":60,"type":"text","text":"Card example"},
+		{"id":"1f57082d729f0172","x":-135,"y":-80,"width":250,"height":50,"type":"text","text":"Another card"}
+	],
+	"edges":[
+		{"id":"38f5f6c0d674134b","fromNode":"c2b23beb10f7467d","fromSide":"bottom","toNode":"1f57082d729f0172","toSide":"top"}
+	]
+}
