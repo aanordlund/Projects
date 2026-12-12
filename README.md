@@ -1,3 +1,3 @@
 # Projects
 
-[IMF](docs/README.md)
+[IMF](docs/IMF/README.md)
