@@ -1,1 +1,1 @@
-[[docs/IMF/Index|Index]]
+[[IMF project plans|IMF project plans]]
