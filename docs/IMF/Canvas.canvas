@@ -2,7 +2,7 @@
 	"nodes":[
 		{"id":"c2b23beb10f7467d","x":-260,"y":-220,"width":250,"height":60,"type":"text","text":"Card example"},
 		{"id":"1f57082d729f0172","x":-135,"y":-80,"width":250,"height":50,"type":"text","text":"Another card"},
-		{"id":"6a9fb3e79ff4e589","x":200,"y":-127,"width":260,"height":145,"type":"file","file":"docs/IMF/Project plan.md"}
+		{"id":"6a9fb3e79ff4e589","x":200,"y":-127,"width":260,"height":145,"type":"file","file":"IMF/Project plan.md"}
 	],
 	"edges":[
 		{"id":"38f5f6c0d674134b","fromNode":"c2b23beb10f7467d","fromSide":"bottom","toNode":"1f57082d729f0172","toSide":"top"},
