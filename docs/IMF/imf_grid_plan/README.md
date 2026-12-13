@@ -1,7 +1,7 @@
 # IMF peak versus sonic Mach number
 
 **DISPATCH simulation plan · 11 December 2026**  
-Draft for discussion — physical design agreed; AMR level convention confirmed by Åke; execution priorities proposed, remaining code-level settings to verify.
+Draft for discussion — physical design agreed; AMR level convention confirmed by Åke; execution priorities proposed, remaining code-level settings to verify
 
 ## Objective
 
