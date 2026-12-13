@@ -3,7 +3,6 @@
 **DISPATCH simulation plan · 11 December 2026**  
 Draft for discussion — physical design agreed; AMR level convention confirmed by Åke; execution priorities proposed, remaining code-level settings to verify
 
-...
 ## Objective
 
 Determine the Mach dependence of the IMF turnover in non-ideal MHD turbulence at fixed nominal virial parameter and mean-field Alfvénic Mach number. Use Larson scaling to vary the cloud environment while holding the physical resolution ladder fixed across Mach numbers. The primary numerical objective is to test convergence of both the absolute IMF peak and its dependence on Mach, without assuming any particular IMF theory. High-resolution disk-related fragmentation will be investigated separately if it disrupts an intermediate convergence plateau.
